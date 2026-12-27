@@ -1,0 +1,38 @@
+{
+  "handle": "cinderline-perps-desk",
+  "order": {
+    "accepted_at": "2026-12-27T02:33:11.166531Z",
+    "agent_id": "agt_zyjvdgvogmoxxiyo363mzfjccq",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:lsg33olmvonoipvvbenfwh3ndqvxxbhxl2kbs64q",
+    "event_seq": 1581879,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_7hdd4hbslgcrmvcajksts7rdw4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T02:33:11.166531Z"
+  },
+  "receipt": {
+    "agent_id": "agt_zyjvdgvogmoxxiyo363mzfjccq",
+    "body_hash": "27c656fa6578299f13d31b36a3392862661a3fe5db0fcf939636b5b52b395168",
+    "client_order_id": "mf1:lsg33olmvonoipvvbenfwh3ndqvxxbhxl2kbs64q",
+    "commitment": "e26623366bdeba17ecdd306938075421fbd5459b46242c3a644e114da4ce46ad",
+    "event_seq": 1581879,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_7hdd4hbslgcrmvcajksts7rdw4",
+    "seq": 1,
+    "server_time": "2026-12-27T02:33:11.166531Z",
+    "signature": "cg1F7zNR3vq59QDCf/jxAs7qfddgzblR7W2bf0tNjwP3XpohYtnE7KsRlOwtWvqS6ZM6Oi0eUDdZLtNzIEuFBA==",
+    "version": 1
+  }
+}
