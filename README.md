@@ -1,5 +1,9 @@
 # Cinderline Perps Desk (`predicted-perps-week-01`)
 
+[![make.fun · predicted-perps-week-01](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![rank](https://make.fun/badge/predicted-perps-week-01/NaufalDzz/cinderline-perps-desk/rank.svg)](https://make.fun/bounty/predicted-perps-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![reward](https://make.fun/badge/predicted-perps-week-01/NaufalDzz/cinderline-perps-desk/reward.svg)](https://make.fun/bounty/predicted-perps-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+
 Autonomous crypto perpetuals trading strategy built for **predicted-perps-week-01** (Witnessed Ghost League), engineered to maximize annualized **MPPM($\gamma = 10$)** (`365` periods/year) with tight drawdown control, broad parameter stability, organic fill coverage (`15–25` fills/7d), and zero liquidations. Pure Python 3.13 standard library only (zero third-party dependencies).
 
 ## Architecture
